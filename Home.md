@@ -13,3 +13,8 @@ composer require bridgewatercollege/canvas-api-bundle
 
 Once installed you need to run "Symfony Migrate" and get the entities into the database. Make sure your database is configured before hand.
 
+After the table's are created you can run the setup configuration command from your installed directory. Answer the prompted questions as they appear.
+```
+php bin/console canvas-api:create-canvas-configuration
+```
+
