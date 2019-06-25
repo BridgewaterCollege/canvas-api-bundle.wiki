@@ -5,3 +5,11 @@ To get started you need to generate an application specific API token, it's prob
 
 Their primary documentation portal can be found here: 
 * https://canvas.instructure.com/doc/api/
+
+## Initial Configuration/Set-Up:
+```
+composer require bridgewatercollege/canvas-api-bundle
+```
+
+Once installed you need to run "Symfony Migrate" and get the entities into the database. Make sure your database is configured before hand.
+
